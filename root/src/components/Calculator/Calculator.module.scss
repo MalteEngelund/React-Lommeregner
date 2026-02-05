@@ -1,0 +1,35 @@
+.calcNumbers{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  button {
+    border: 2px solid white;
+  }
+  button:last-of-type {
+    grid-column: 2 / 3;
+  }
+}
+.actionB {
+  display: flex;
+  gap: 5px;
+  button {
+    border: 2px solid white;
+  }
+}
+
+.calcContainer{
+  background-color: #3c3c3c;
+  border: 2px solid white;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  h2 {
+    background-color: #616161;
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 10px;
+  }
+}
